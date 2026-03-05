@@ -1,0 +1,12 @@
+﻿{
+  "name": "tg-league-bot",
+  "version": "0.1.0",
+  "private": true,
+  "engines": { "node": "20.x" },
+  "scripts": {
+    "build": "node --check api/index.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.3"
+  }
+}
