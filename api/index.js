@@ -13,7 +13,7 @@ const bot = BOT_TOKEN
 if (bot) {
   bot.start((ctx) => {
     return ctx.reply(
-      "от онлайн ✅\n\nоманды:\n/ping — проверка\n",
+      "Бот онлайн ✅\n\nКоманды:\n/ping — проверка\n",
       Markup.inlineKeyboard([[Markup.button.callback("🏓 Ping", "ping")]])
     );
   });
